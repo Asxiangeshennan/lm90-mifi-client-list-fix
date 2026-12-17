@@ -1,0 +1,13 @@
+# 本地 Wi-Fi 凭据 / 路由器管理凭据，绝不提交
+wifi_secrets.h
+secrets.h
+.env
+*.secret
+*.local
+
+# 构建产物
+.pio/
+build/
+*.bin
+*.elf
+*.hex
