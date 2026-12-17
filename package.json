@@ -1,0 +1,50 @@
+{
+  "name": "lm90-mifi-client-list-fix",
+  "version": "1.0.0",
+  "description": "Agent skill + fix: Lenovo LM90 5G MiFi (UDX710) WiFi client list not showing ESP32/ESP8266/embedded Wi-Fi clients. Gateway TCP knock + DHCP hostname order.",
+  "license": "MIT",
+  "author": "Asxiangeshennan",
+  "homepage": "https://github.com/Asxiangeshennan/lm90-mifi-client-list-fix#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asxiangeshennan/lm90-mifi-client-list-fix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Asxiangeshennan/lm90-mifi-client-list-fix/issues"
+  },
+  "keywords": [
+    "lm90",
+    "mifi",
+    "udx710",
+    "wifi-client-list",
+    "agent-skill",
+    "opencode-skill",
+    "esp32",
+    "esp32-s3",
+    "esp8266",
+    "stm32",
+    "dhcp-hostname",
+    "gateway-knock"
+  ],
+  "bin": {
+    "lm90-mifi-skill": "bin/install-skill.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14.14.0"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node bin/install-skill.js --help",
+    "pack:check": "npm pack --dry-run"
+  }
+}

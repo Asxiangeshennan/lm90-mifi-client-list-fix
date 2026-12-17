@@ -2,6 +2,56 @@
 
 > **TL;DR**：Wi-Fi 连上并拿到 IP 后，对默认网关的 80 端口做一次 TCP 连接并立即关闭。LM90 管理页的“WiFi 终端列表”会立刻把设备列出来。只配置 DHCP hostname、mDNS，或者只收 UDP 包，都不够。
 
+## 下载 / 安装（npm 方式）
+
+本仓库本身就是一个可执行的 npm 包，提供 `lm90-mifi-skill` 安装命令，把 skill 安装到 `~/.agents/skills/wifi-client-visibility`（OpenCode / Codex 通用）。
+
+### 方式 A：npm 直接从 GitHub 下载安装（无需 npm 账号，现在可用）
+
+```bash
+# 一键下载并安装 / 更新 skill（npx 会通过 npm 拉取 GitHub 上的包）
+npx --yes github:Asxiangeshennan/lm90-mifi-client-list-fix
+
+# 或者装成全局命令再执行
+npm install -g github:Asxiangeshennan/lm90-mifi-client-list-fix
+lm90-mifi-skill install
+```
+
+也可以指定给其他 agent 或自定义目录：
+
+```bash
+lm90-mifi-skill install --target claude     # ~/.claude/skills/
+lm90-mifi-skill install --target opencode   # ~/.config/opencode/skills/
+lm90-mifi-skill install --dir D:\my-skills  # 自定义 skills 根目录
+lm90-mifi-skill install --force             # 覆盖非本 skill 的同名目录
+```
+
+重复执行会自动更新已安装的 `wifi-client-visibility`。安装完成后，对 AI 说：
+
+```text
+用 wifi-client-visibility 排查设备在路由器/MiFi 终端列表不显示的问题
+```
+
+### 方式 B：npm registry（npmjs.com）
+
+包已按 `npm publish` 结构准备（`package.json` + `bin/install-skill.js` + `skills/`）。在 npmjs 上可查 `lm90-mifi-client-list-fix`；若所在环境/镜像可以访问 npmjs 上的该包，可这样装：
+
+```bash
+npx --yes lm90-mifi-client-list-fix
+# 或
+npm install -g lm90-mifi-client-list-fix
+lm90-mifi-skill install
+```
+
+> 说明：当前发布环境没有登录 npm 账号，npmjs 正式发布需作者本机执行以下命令（包内已设 `publishConfig` 指向官方 registry）：
+>
+> ```bash
+> npm login --registry=https://registry.npmjs.org/
+> npm publish --access public --registry=https://registry.npmjs.org/
+> ```
+>
+> 发布后 `https://www.npmjs.com/package/lm90-mifi-client-list-fix` 即可访问，上面的方式 B 可直接使用；在发布前请使用方式 A（同样是 npm 下载/安装）。
+
 关键词：`LM90`、`5G MiFi`、`UDX710`、`WiFi 终端列表`、`设备不显示`、`ESP32`、`ESP32-S3`、`ESP8266`、`STM32`、`DHCP hostname`、`mDNS`、`gateway knock`
 
 ## 症状
