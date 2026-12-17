@@ -1,0 +1,4 @@
+interface:
+  display_name: "WiFi 终端列表可见性排查"
+  short_description: "设备连上 WiFi 但路由器/MiFi 管理页看不到？网关 TCP 叩门 + DHCP 主机名顺序修复。"
+  default_prompt: "使用 wifi-client-visibility skill 排查设备在 LM90/路由器管理页 WiFi 终端列表不显示的问题，必要时加入入网后网关 TCP 叩门并验证。"

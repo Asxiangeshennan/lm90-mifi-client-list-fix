@@ -187,6 +187,13 @@ On some Lenovo LM90 (UDX710) 5G MiFi firmware, the admin page's Wi-Fi client lis
 
 Fix: after the STA gets an IP, make a TCP connection to the default gateway port 80 (e.g. `WiFiClient.connect(WiFi.gatewayIP(), 80, 2000)`) and immediately close it. Also set the hostname before switching to STA mode on Arduino-ESP32 2.x, and repeat the gateway knock after reconnecting.
 
+## Agent Skill（可直接调用）
+
+本仓库同时维护了一个 skill（OpenCode / Codex 兼容）：`skills/wifi-client-visibility/`。
+
+- 本地安装位置：`~/.agents/skills/wifi-client-visibility/`（本机已安装并注册；触发词包含“WiFi 终端列表不显示 / 路由器看不到设备 / LM90 隐身”等）
+- 内容：`SKILL.md` 排查流程、ESP32/ESP32-S3 网关 TCP 叩门代码、ESP8266 AT 老方案、验证命令与失败分流
+
 ## License
 
 MIT
