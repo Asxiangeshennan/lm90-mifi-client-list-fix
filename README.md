@@ -6,7 +6,22 @@
 
 本仓库本身就是一个可执行的 npm 包，提供 `lm90-mifi-skill` 安装命令，把 skill 安装到 `~/.agents/skills/wifi-client-visibility`（OpenCode / Codex 通用）。
 
-### 方式 A：npm 直接从 GitHub 下载安装（无需 npm 账号，现在可用）
+### 方式 A：npmjs 官方源（已发布 v1.0.0，推荐）
+
+npm 页面：https://www.npmjs.com/package/lm90-mifi-client-list-fix
+
+```bash
+# 一键下载并安装 / 更新 skill
+npx --yes lm90-mifi-client-list-fix
+
+# 或全局安装，再用 lm90-mifi-skill 命令
+npm install -g lm90-mifi-client-list-fix
+lm90-mifi-skill install
+```
+
+> 新包首次发布时 npm 会短暂创建 `0.0.0-stage` 占位并走 staged publishing 审核；`latest` 指向 `1.0.0` 后即可正常安装。
+
+### 方式 B：npm 直接从 GitHub 下载（备用，无需 npmjs 同步）
 
 ```bash
 # 一键下载并安装 / 更新 skill（npx 会通过 npm 拉取 GitHub 上的包）
@@ -31,26 +46,6 @@ lm90-mifi-skill install --force             # 覆盖非本 skill 的同名目录
 ```text
 用 wifi-client-visibility 排查设备在路由器/MiFi 终端列表不显示的问题
 ```
-
-### 方式 B：npm registry（npmjs.com）
-
-包已按 `npm publish` 结构准备（`package.json` + `bin/install-skill.js` + `skills/`）。在 npmjs 上可查 `lm90-mifi-client-list-fix`；若所在环境/镜像可以访问 npmjs 上的该包，可这样装：
-
-```bash
-npx --yes lm90-mifi-client-list-fix
-# 或
-npm install -g lm90-mifi-client-list-fix
-lm90-mifi-skill install
-```
-
-> 说明：作者 npm 账号已登录（`asxiange~shennan`），但账号开启了两步验证（2FA），
-> `npm publish` 每次需要一次性验证码或带 2FA 旁路权限的 granular token；正式发布命令：
->
-> ```bash
-> npm publish --access public --registry=https://registry.npmjs.org/ --otp=<你的验证码>
-> ```
->
-> 发布后 `https://www.npmjs.com/package/lm90-mifi-client-list-fix` 即可访问，上面的方式 B 可直接使用；在发布前请使用方式 A（同样是 npm 下载/安装）。
 
 关键词：`LM90`、`5G MiFi`、`UDX710`、`WiFi 终端列表`、`设备不显示`、`ESP32`、`ESP32-S3`、`ESP8266`、`STM32`、`DHCP hostname`、`mDNS`、`gateway knock`
 
