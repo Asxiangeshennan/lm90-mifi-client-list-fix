@@ -43,11 +43,11 @@ npm install -g lm90-mifi-client-list-fix
 lm90-mifi-skill install
 ```
 
-> 说明：当前发布环境没有登录 npm 账号，npmjs 正式发布需作者本机执行以下命令（包内已设 `publishConfig` 指向官方 registry）：
+> 说明：作者 npm 账号已登录（`asxiange~shennan`），但账号开启了两步验证（2FA），
+> `npm publish` 每次需要一次性验证码或带 2FA 旁路权限的 granular token；正式发布命令：
 >
 > ```bash
-> npm login --registry=https://registry.npmjs.org/
-> npm publish --access public --registry=https://registry.npmjs.org/
+> npm publish --access public --registry=https://registry.npmjs.org/ --otp=<你的验证码>
 > ```
 >
 > 发布后 `https://www.npmjs.com/package/lm90-mifi-client-list-fix` 即可访问，上面的方式 B 可直接使用；在发布前请使用方式 A（同样是 npm 下载/安装）。
