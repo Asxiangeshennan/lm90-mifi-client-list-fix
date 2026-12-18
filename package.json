@@ -1,6 +1,6 @@
 {
   "name": "lm90-mifi-client-list-fix",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Agent skill + fix: Lenovo LM90 5G MiFi (UDX710) WiFi client list not showing ESP32/ESP8266/embedded Wi-Fi clients. Gateway TCP knock + DHCP hostname order.",
   "license": "MIT",
   "author": "Asxiangeshennan",

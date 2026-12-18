@@ -8,7 +8,7 @@
 
 本仓库本身就是一个可执行的 npm 包，提供 `lm90-mifi-skill` 安装命令，把 skill 安装到 `~/.agents/skills/wifi-client-visibility`（OpenCode / Codex 通用）。
 
-### 方式 A：npmjs 官方源（已发布 v1.0.1，推荐）
+### 方式 A：npmjs 官方源（已发布 v1.0.2，推荐）
 
 npm 页面：https://www.npmjs.com/package/lm90-mifi-client-list-fix
 
@@ -21,7 +21,7 @@ npm install -g lm90-mifi-client-list-fix
 lm90-mifi-skill install
 ```
 
-> 新包首次发布时 npm 会短暂创建 `0.0.0-stage` 占位并走 staged publishing 审核；`latest` 指向 `1.0.0` 后即可正常安装。
+> 新包首次发布时 npm 会短暂创建 `0.0.0-stage` 占位并走 staged publishing 审核；`latest` 指向正式版本后即可正常安装。
 
 ### 方式 B：npm 直接从 GitHub 下载（备用，无需 npmjs 同步）
 
