@@ -2,6 +2,8 @@
 
 > **TL;DR**：Wi-Fi 连上并拿到 IP 后，对默认网关的 80 端口做一次 TCP 连接并立即关闭。LM90 管理页的“WiFi 终端列表”会立刻把设备列出来。只配置 DHCP hostname、mDNS，或者只收 UDP 包，都不够。
 
+📝 **配套文章（CSDN）**：[ESP32 连上 WiFi 却不在 LM90 终端列表：ipmonitor 收录机制与网关 TCP 解法](https://blog.csdn.net/2503_93333717/article/details/172637596?spm=1001.2014.3001.5501)
+
 ## 下载 / 安装（npm 方式）
 
 本仓库本身就是一个可执行的 npm 包，提供 `lm90-mifi-skill` 安装命令，把 skill 安装到 `~/.agents/skills/wifi-client-visibility`（OpenCode / Codex 通用）。
